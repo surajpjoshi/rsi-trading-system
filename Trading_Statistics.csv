@@ -1,7 +1,7 @@
 ﻿Metric,Value
 Total Setups,569.0
-Completed Setups,555.0
-Active Setups,14.0
+Completed Setups,558.0
+Active Setups,11.0
 +1% Hit Rate %,0.0
 +2% Hit Rate %,0.0
 +3% Hit Rate %,0.0
@@ -11,7 +11,7 @@ Active Setups,14.0
 -3% Hit Rate %,0.0
 Average Max Gain %,0.0
 Average Max Loss %,0.0
-Average 1D Return %,2.16
-Average 3D Return %,0.06
-Average 5D Return %,2.79
+Average 1D Return %,-0.06
+Average 3D Return %,0.88
+Average 5D Return %,-1.1
 3% Target Win Rate %,0.0
