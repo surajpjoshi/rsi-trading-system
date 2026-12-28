@@ -1,6 +1,6 @@
 [
   {
-    "Scan Time":"2026-12-28 17:57:46",
+    "Scan Time":"2026-12-28 18:28:40",
     "Symbol":"YATHARTH",
     "Tag":"Volume Shocker, All Time High",
     "Instrument Key":"NSE_EQ|INE0JO301016",
@@ -8,7 +8,7 @@
     "Current Week RSI":58.06,
     "Previous Week RSI":57.77,
     "Weekly RSI Change":0.29,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":36.12,
     "Previous Hourly RSI":35.17,
     "Hourly RSI Change":0.94,
@@ -37,7 +37,7 @@
     "Reason":"Weekly RSI 58.06 > 50 + Hourly RSI touched 30 + 15m Close > Previous 15m High"
   },
   {
-    "Scan Time":"2026-12-28 17:58:06",
+    "Scan Time":"2026-12-28 18:29:00",
     "Symbol":"TECHM",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE669C01036",
@@ -45,7 +45,7 @@
     "Current Week RSI":58.29,
     "Previous Week RSI":56.62,
     "Weekly RSI Change":1.66,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":38.98,
     "Previous Hourly RSI":25.19,
     "Hourly RSI Change":13.79,
@@ -74,7 +74,7 @@
     "Reason":"Weekly RSI 58.29 > 50 + Hourly RSI touched 30 + 15m Close > Previous 15m High"
   },
   {
-    "Scan Time":"2026-12-28 17:56:53",
+    "Scan Time":"2026-12-28 18:27:47",
     "Symbol":"NSE:GLENMARK",
     "Tag":"1M-niftypharma-Top-3",
     "Instrument Key":"NSE_EQ|INE935A01035",
@@ -82,7 +82,7 @@
     "Current Week RSI":80.12,
     "Previous Week RSI":81.64,
     "Weekly RSI Change":-1.52,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":40.18,
     "Previous Hourly RSI":48.19,
     "Hourly RSI Change":-8.01,
@@ -111,7 +111,7 @@
     "Reason":"Weekly RSI 80.12 > 50 + Hourly RSI touched 30 + 15m Close > Previous 15m High"
   },
   {
-    "Scan Time":"2026-12-28 17:57:20",
+    "Scan Time":"2026-12-28 18:28:14",
     "Symbol":"PAYTM",
     "Tag":"All Time High",
     "Instrument Key":"NSE_EQ|INE982J01020",
@@ -119,7 +119,7 @@
     "Current Week RSI":51.06,
     "Previous Week RSI":51.07,
     "Weekly RSI Change":-0.01,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":40.48,
     "Previous Hourly RSI":40.51,
     "Hourly RSI Change":-0.03,
@@ -148,7 +148,7 @@
     "Reason":"Weekly RSI 51.06 > 50 + Hourly RSI touched 30 + 15m Close > Previous 15m High"
   },
   {
-    "Scan Time":"2026-12-28 17:56:50",
+    "Scan Time":"2026-12-28 18:27:44",
     "Symbol":"NSE:MAHABANK",
     "Tag":"1M-niftymedia-Top-5",
     "Instrument Key":"NSE_EQ|INE457A01014",
@@ -156,7 +156,7 @@
     "Current Week RSI":50.75,
     "Previous Week RSI":51.51,
     "Weekly RSI Change":-0.76,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":41.55,
     "Previous Hourly RSI":46.61,
     "Hourly RSI Change":-5.06,
@@ -185,7 +185,7 @@
     "Reason":"Weekly RSI 50.75 > 50 + Hourly RSI touched 30 + 15m Close > Previous 15m High"
   },
   {
-    "Scan Time":"2026-12-28 17:57:21",
+    "Scan Time":"2026-12-28 18:28:16",
     "Symbol":"MAHABANK",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE457A01014",
@@ -193,7 +193,7 @@
     "Current Week RSI":50.75,
     "Previous Week RSI":51.51,
     "Weekly RSI Change":-0.76,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":41.55,
     "Previous Hourly RSI":46.61,
     "Hourly RSI Change":-5.06,
@@ -222,7 +222,7 @@
     "Reason":"Weekly RSI 50.75 > 50 + Hourly RSI touched 30 + 15m Close > Previous 15m High"
   },
   {
-    "Scan Time":"2026-12-28 17:58:08",
+    "Scan Time":"2026-12-28 18:29:02",
     "Symbol":"HCLTECH",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE860A01027",
@@ -230,7 +230,7 @@
     "Current Week RSI":53.75,
     "Previous Week RSI":52.59,
     "Weekly RSI Change":1.16,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":44.33,
     "Previous Hourly RSI":32.75,
     "Hourly RSI Change":11.58,
@@ -259,7 +259,7 @@
     "Reason":"Weekly RSI 53.75 > 50 + Hourly RSI touched 30 + 15m Close > Previous 15m High"
   },
   {
-    "Scan Time":"2026-12-28 17:58:07",
+    "Scan Time":"2026-12-28 18:29:01",
     "Symbol":"TCS",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE467B01029",
@@ -267,7 +267,7 @@
     "Current Week RSI":53.22,
     "Previous Week RSI":52.42,
     "Weekly RSI Change":0.8,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":46.73,
     "Previous Hourly RSI":37.83,
     "Hourly RSI Change":8.89,
@@ -296,7 +296,7 @@
     "Reason":"Weekly RSI 53.22 > 50 + Hourly RSI touched 30 + 15m Close > Previous 15m High"
   },
   {
-    "Scan Time":"2026-12-28 17:56:54",
+    "Scan Time":"2026-12-28 18:27:48",
     "Symbol":"NSE:LAURUSLABS",
     "Tag":"1M-niftypharma-Top-4",
     "Instrument Key":"NSE_EQ|INE947Q01028",
@@ -304,7 +304,7 @@
     "Current Week RSI":77.15,
     "Previous Week RSI":81.88,
     "Weekly RSI Change":-4.72,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":48.25,
     "Previous Hourly RSI":69.18,
     "Hourly RSI Change":-20.93,
@@ -333,7 +333,7 @@
     "Reason":"Weekly RSI 77.15 > 50 + Hourly RSI touched 30 + 15m Close > Previous 15m High"
   },
   {
-    "Scan Time":"2026-12-28 17:57:50",
+    "Scan Time":"2026-12-28 18:28:44",
     "Symbol":"CUPID",
     "Tag":"Volume Shocker, 52 Week High",
     "Instrument Key":"NSE_EQ|INE509F01029",
@@ -341,7 +341,7 @@
     "Current Week RSI":58.78,
     "Previous Week RSI":65.19,
     "Weekly RSI Change":-6.42,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":17.39,
     "Previous Hourly RSI":36.3,
     "Hourly RSI Change":-18.9,
@@ -370,7 +370,7 @@
     "Reason":"Weekly RSI 58.78 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 372.75 <= Previous High 375.85)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:12",
+    "Scan Time":"2026-12-28 18:28:06",
     "Symbol":"NSE:CYIENT",
     "Tag":"Nifty Smallcap 250-TOP-10",
     "Instrument Key":"NSE_EQ|INE136B01020",
@@ -378,7 +378,7 @@
     "Current Week RSI":68.82,
     "Previous Week RSI":77.59,
     "Weekly RSI Change":-8.77,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":24.84,
     "Previous Hourly RSI":39.9,
     "Hourly RSI Change":-15.06,
@@ -407,7 +407,7 @@
     "Reason":"Weekly RSI 68.82 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 1379.4 <= Previous High 1413.0)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:19",
+    "Scan Time":"2026-12-28 18:28:13",
     "Symbol":"CYIENT",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE136B01020",
@@ -415,7 +415,7 @@
     "Current Week RSI":68.82,
     "Previous Week RSI":77.59,
     "Weekly RSI Change":-8.77,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":24.84,
     "Previous Hourly RSI":39.9,
     "Hourly RSI Change":-15.06,
@@ -444,7 +444,7 @@
     "Reason":"Weekly RSI 68.82 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 1379.4 <= Previous High 1413.0)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:03",
+    "Scan Time":"2026-12-28 18:27:58",
     "Symbol":"NSE:PARAS",
     "Tag":"6M-niftyindiadefence-Top-3",
     "Instrument Key":"NSE_EQ|INE045601023",
@@ -452,7 +452,7 @@
     "Current Week RSI":62.33,
     "Previous Week RSI":67.08,
     "Weekly RSI Change":-4.75,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":28.86,
     "Previous Hourly RSI":46.2,
     "Hourly RSI Change":-17.35,
@@ -481,7 +481,7 @@
     "Reason":"Weekly RSI 62.33 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 1513.0 <= Previous High 1517.0)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:15",
+    "Scan Time":"2026-12-28 18:28:09",
     "Symbol":"PARAS",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE045601023",
@@ -489,7 +489,7 @@
     "Current Week RSI":62.33,
     "Previous Week RSI":67.08,
     "Weekly RSI Change":-4.75,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":28.86,
     "Previous Hourly RSI":46.2,
     "Hourly RSI Change":-17.35,
@@ -518,7 +518,7 @@
     "Reason":"Weekly RSI 62.33 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 1513.0 <= Previous High 1517.0)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:05",
+    "Scan Time":"2026-12-28 18:27:59",
     "Symbol":"NSE:DYNAMATECH",
     "Tag":"6M-niftyindiadefence-Top-5",
     "Instrument Key":"NSE_EQ|INE221B01012",
@@ -526,7 +526,7 @@
     "Current Week RSI":60.86,
     "Previous Week RSI":64.92,
     "Weekly RSI Change":-4.05,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":29.91,
     "Previous Hourly RSI":46.36,
     "Hourly RSI Change":-16.45,
@@ -555,7 +555,7 @@
     "Reason":"Weekly RSI 60.86 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 14300.0 <= Previous High 14451.0)"
   },
   {
-    "Scan Time":"2026-12-28 17:56:49",
+    "Scan Time":"2026-12-28 18:27:43",
     "Symbol":"NSE:BANKINDIA",
     "Tag":"1M-niftymedia-Top-4",
     "Instrument Key":"NSE_EQ|INE084A01016",
@@ -563,7 +563,7 @@
     "Current Week RSI":55.91,
     "Previous Week RSI":58.29,
     "Weekly RSI Change":-2.38,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":30.57,
     "Previous Hourly RSI":40.61,
     "Hourly RSI Change":-10.04,
@@ -592,7 +592,7 @@
     "Reason":"Weekly RSI 55.91 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 159.21 <= Previous High 159.95)"
   },
   {
-    "Scan Time":"2026-12-28 17:56:56",
+    "Scan Time":"2026-12-28 18:27:49",
     "Symbol":"NSE:PVRINOX",
     "Tag":"3M-niftymedia-Top-1",
     "Instrument Key":"NSE_EQ|INE191H01014",
@@ -600,7 +600,7 @@
     "Current Week RSI":65.72,
     "Previous Week RSI":68.35,
     "Weekly RSI Change":-2.63,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":30.62,
     "Previous Hourly RSI":41.28,
     "Hourly RSI Change":-10.66,
@@ -629,7 +629,7 @@
     "Reason":"Weekly RSI 65.72 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 1595.0 <= Previous High 1597.1)"
   },
   {
-    "Scan Time":"2026-12-28 17:56:59",
+    "Scan Time":"2026-12-28 18:27:52",
     "Symbol":"NSE:SAREGAMA",
     "Tag":"3M-niftymedia-Top-3",
     "Instrument Key":"NSE_EQ|INE979A01025",
@@ -637,7 +637,7 @@
     "Current Week RSI":53.67,
     "Previous Week RSI":56.0,
     "Weekly RSI Change":-2.34,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":33.68,
     "Previous Hourly RSI":43.51,
     "Hourly RSI Change":-9.83,
@@ -666,7 +666,7 @@
     "Reason":"Weekly RSI 53.67 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 552.5 <= Previous High 556.45)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:01",
+    "Scan Time":"2026-12-28 18:27:56",
     "Symbol":"NSE:UNIMECH",
     "Tag":"6M-niftyindiadefence-Top-1",
     "Instrument Key":"NSE_EQ|INE0U3I01011",
@@ -674,7 +674,7 @@
     "Current Week RSI":66.34,
     "Previous Week RSI":69.34,
     "Weekly RSI Change":-3.0,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":35.02,
     "Previous Hourly RSI":46.94,
     "Hourly RSI Change":-11.92,
@@ -703,7 +703,7 @@
     "Reason":"Weekly RSI 66.34 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 1959.8 <= Previous High 1963.0)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:10",
+    "Scan Time":"2026-12-28 18:28:04",
     "Symbol":"NSE:SHYAMMETL",
     "Tag":"Nifty Smallcap 250-TOP-4",
     "Instrument Key":"NSE_EQ|INE810G01011",
@@ -711,7 +711,7 @@
     "Current Week RSI":58.95,
     "Previous Week RSI":60.24,
     "Weekly RSI Change":-1.28,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":35.32,
     "Previous Hourly RSI":41.46,
     "Hourly RSI Change":-6.14,
@@ -740,7 +740,7 @@
     "Reason":"Weekly RSI 58.95 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 1247.0 <= Previous High 1252.8)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:09",
+    "Scan Time":"2026-12-28 18:28:03",
     "Symbol":"NSE:WELSPUNLIV",
     "Tag":"Nifty Smallcap 250-TOP-1",
     "Instrument Key":"NSE_EQ|INE192B01031",
@@ -748,7 +748,7 @@
     "Current Week RSI":65.18,
     "Previous Week RSI":66.13,
     "Weekly RSI Change":-0.95,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":37.79,
     "Previous Hourly RSI":39.91,
     "Hourly RSI Change":-2.12,
@@ -777,7 +777,7 @@
     "Reason":"Weekly RSI 65.18 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 265.25 <= Previous High 265.45)"
   },
   {
-    "Scan Time":"2026-12-28 17:58:02",
+    "Scan Time":"2026-12-28 18:28:56",
     "Symbol":"WELSPUNLIV",
     "Tag":"Volume Shocker, All Time High, Strong Momentum",
     "Instrument Key":"NSE_EQ|INE192B01031",
@@ -785,7 +785,7 @@
     "Current Week RSI":65.18,
     "Previous Week RSI":66.13,
     "Weekly RSI Change":-0.95,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":37.79,
     "Previous Hourly RSI":39.91,
     "Hourly RSI Change":-2.12,
@@ -814,7 +814,7 @@
     "Reason":"Weekly RSI 65.18 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 265.25 <= Previous High 265.45)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:55",
+    "Scan Time":"2026-12-28 18:28:48",
     "Symbol":"OPTIEMUS",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE350C01017",
@@ -822,7 +822,7 @@
     "Current Week RSI":54.82,
     "Previous Week RSI":55.29,
     "Weekly RSI Change":-0.47,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":45.8,
     "Previous Hourly RSI":51.54,
     "Hourly RSI Change":-5.74,
@@ -851,7 +851,7 @@
     "Reason":"Weekly RSI 54.82 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 715.0 <= Previous High 715.45)"
   },
   {
-    "Scan Time":"2026-12-28 17:56:51",
+    "Scan Time":"2026-12-28 18:27:46",
     "Symbol":"NSE:PPLPHARMA",
     "Tag":"1M-niftypharma-Top-2",
     "Instrument Key":"NSE_EQ|INE0DK501011",
@@ -859,7 +859,7 @@
     "Current Week RSI":71.95,
     "Previous Week RSI":72.72,
     "Weekly RSI Change":-0.77,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":45.84,
     "Previous Hourly RSI":51.17,
     "Hourly RSI Change":-5.34,
@@ -888,7 +888,7 @@
     "Reason":"Weekly RSI 71.95 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 270.0 <= Previous High 270.37)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:24",
+    "Scan Time":"2026-12-28 18:28:18",
     "Symbol":"BALRAMCHIN",
     "Tag":"All Time High",
     "Instrument Key":"NSE_EQ|INE119A01028",
@@ -896,7 +896,7 @@
     "Current Week RSI":50.69,
     "Previous Week RSI":51.46,
     "Weekly RSI Change":-0.77,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":45.94,
     "Previous Hourly RSI":49.22,
     "Hourly RSI Change":-3.28,
@@ -925,7 +925,7 @@
     "Reason":"Weekly RSI 50.69 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 640.25 <= Previous High 642.95)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:06",
+    "Scan Time":"2026-12-28 18:28:00",
     "Symbol":"NSE:MTARTECH",
     "Tag":"YTD-niftyindiadefence-Top-1",
     "Instrument Key":"NSE_EQ|INE864I01014",
@@ -933,7 +933,7 @@
     "Current Week RSI":56.44,
     "Previous Week RSI":57.54,
     "Weekly RSI Change":-1.1,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":46.18,
     "Previous Hourly RSI":62.66,
     "Hourly RSI Change":-16.48,
@@ -962,7 +962,7 @@
     "Reason":"Weekly RSI 56.44 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 7250.5 <= Previous High 7275.0)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:00",
+    "Scan Time":"2026-12-28 18:27:54",
     "Symbol":"NSE:GLAND",
     "Tag":"3M-niftypharma-Top-5",
     "Instrument Key":"NSE_EQ|INE068V01023",
@@ -970,7 +970,7 @@
     "Current Week RSI":67.65,
     "Previous Week RSI":68.99,
     "Weekly RSI Change":-1.35,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":47.47,
     "Previous Hourly RSI":54.14,
     "Hourly RSI Change":-6.67,
@@ -999,7 +999,7 @@
     "Reason":"Weekly RSI 67.65 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 3340.0 <= Previous High 3341.9)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:36",
+    "Scan Time":"2026-12-28 18:28:30",
     "Symbol":"GLAND",
     "Tag":"Volume Shocker, 52 Week High, All Time High, Strong Momentum, Pullback Entry",
     "Instrument Key":"NSE_EQ|INE068V01023",
@@ -1007,7 +1007,7 @@
     "Current Week RSI":67.65,
     "Previous Week RSI":68.99,
     "Weekly RSI Change":-1.35,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":47.47,
     "Previous Hourly RSI":54.14,
     "Hourly RSI Change":-6.67,
@@ -1036,7 +1036,7 @@
     "Reason":"Weekly RSI 67.65 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 3340.0 <= Previous High 3341.9)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:27",
+    "Scan Time":"2026-12-28 18:28:21",
     "Symbol":"INOXINDIA",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE616N01034",
@@ -1044,7 +1044,7 @@
     "Current Week RSI":77.85,
     "Previous Week RSI":78.48,
     "Weekly RSI Change":-0.63,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":47.79,
     "Previous Hourly RSI":53.55,
     "Hourly RSI Change":-5.76,
@@ -1073,7 +1073,7 @@
     "Reason":"Weekly RSI 77.85 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 2678.0 <= Previous High 2680.2)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:08",
+    "Scan Time":"2026-12-28 18:28:02",
     "Symbol":"NSE:AUROPHARMA",
     "Tag":"YTD-niftypharma-Top-4",
     "Instrument Key":"NSE_EQ|INE406A01037",
@@ -1081,7 +1081,7 @@
     "Current Week RSI":72.37,
     "Previous Week RSI":72.22,
     "Weekly RSI Change":0.14,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":48.23,
     "Previous Hourly RSI":46.41,
     "Hourly RSI Change":1.82,
@@ -1110,7 +1110,7 @@
     "Reason":"Weekly RSI 72.37 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 1931.1 <= Previous High 1934.6)"
   },
   {
-    "Scan Time":"2026-12-28 17:57:14",
+    "Scan Time":"2026-12-28 18:28:08",
     "Symbol":"AEROFLEX",
     "Tag":"",
     "Instrument Key":"NSE_EQ|INE024001021",
@@ -1118,7 +1118,7 @@
     "Current Week RSI":55.27,
     "Previous Week RSI":58.09,
     "Weekly RSI Change":-2.81,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":49.77,
     "Previous Hourly RSI":65.24,
     "Hourly RSI Change":-15.47,
@@ -1147,7 +1147,7 @@
     "Reason":"Weekly RSI 55.27 > 50 + Hourly RSI touched 30 + 15m price confirmation failed (Close 512.45 <= Previous High 516.65)"
   },
   {
-    "Scan Time":"2026-12-28 17:56:47",
+    "Scan Time":"2026-12-28 18:27:41",
     "Symbol":"NSE:DHOOTTRANS",
     "Tag":"IPO",
     "Instrument Key":"NSE_EQ|INE01NH01023",
@@ -1155,7 +1155,7 @@
     "Current Week RSI":63.62,
     "Previous Week RSI":65.52,
     "Weekly RSI Change":-1.89,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":49.94,
     "Previous Hourly RSI":60.7,
     "Hourly RSI Change":-10.76,
@@ -1184,7 +1184,7 @@
     "Reason":"Weekly RSI 63.62 > 50, but Hourly RSI has not touched 30 (current 49.94)"
   },
   {
-    "Scan Time":"2026-12-28 17:56:27",
+    "Scan Time":"2026-12-28 18:27:22",
     "Symbol":"SKFINDUS",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE2J8701016",
@@ -1192,7 +1192,7 @@
     "Current Week RSI":54.4,
     "Previous Week RSI":54.5,
     "Weekly RSI Change":-0.1,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":50.09,
     "Previous Hourly RSI":50.09,
     "Hourly RSI Change":0.0,
@@ -1221,7 +1221,7 @@
     "Reason":"Hourly RSI 50.09; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:47",
+    "Scan Time":"2026-12-28 18:26:42",
     "Symbol":"WELCORP",
     "Tag":"Strong Momentum",
     "Instrument Key":"NSE_EQ|INE191B01025",
@@ -1229,7 +1229,7 @@
     "Current Week RSI":57.35,
     "Previous Week RSI":57.01,
     "Weekly RSI Change":0.34,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":50.54,
     "Previous Hourly RSI":45.49,
     "Hourly RSI Change":5.05,
@@ -1258,7 +1258,7 @@
     "Reason":"Hourly RSI 50.54; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:50",
+    "Scan Time":"2026-12-28 18:26:46",
     "Symbol":"URBANCO",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE0CAZ01013",
@@ -1266,7 +1266,7 @@
     "Current Week RSI":65.97,
     "Previous Week RSI":65.6,
     "Weekly RSI Change":0.37,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":50.96,
     "Previous Hourly RSI":47.93,
     "Hourly RSI Change":3.03,
@@ -1295,7 +1295,7 @@
     "Reason":"Hourly RSI 50.96; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:19",
+    "Scan Time":"2026-12-28 18:26:17",
     "Symbol":"NSE:NAZARA",
     "Tag":"3M-niftymedia-Top-5",
     "Instrument Key":"NSE_EQ|INE418L01047",
@@ -1303,7 +1303,7 @@
     "Current Week RSI":53.37,
     "Previous Week RSI":54.0,
     "Weekly RSI Change":-0.63,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":51.05,
     "Previous Hourly RSI":53.46,
     "Hourly RSI Change":-2.41,
@@ -1332,7 +1332,7 @@
     "Reason":"Hourly RSI 51.05; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:56:07",
+    "Scan Time":"2026-12-28 18:27:02",
     "Symbol":"NAZARA",
     "Tag":"Volume Shocker, All Time High",
     "Instrument Key":"NSE_EQ|INE418L01047",
@@ -1340,7 +1340,7 @@
     "Current Week RSI":53.37,
     "Previous Week RSI":54.0,
     "Weekly RSI Change":-0.63,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":51.05,
     "Previous Hourly RSI":53.46,
     "Hourly RSI Change":-2.41,
@@ -1369,7 +1369,7 @@
     "Reason":"Hourly RSI 51.05; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:38",
+    "Scan Time":"2026-12-28 18:26:33",
     "Symbol":"NSE:ATHERENERG",
     "Tag":"Nifty Smallcap 250-TOP-8",
     "Instrument Key":"NSE_EQ|INE0LEZ01016",
@@ -1377,7 +1377,7 @@
     "Current Week RSI":75.05,
     "Previous Week RSI":75.09,
     "Weekly RSI Change":-0.04,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":51.6,
     "Previous Hourly RSI":51.83,
     "Hourly RSI Change":-0.23,
@@ -1406,7 +1406,7 @@
     "Reason":"Hourly RSI 51.60; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:49",
+    "Scan Time":"2026-12-28 18:26:45",
     "Symbol":"ATHERENERG",
     "Tag":"Other",
     "Instrument Key":"NSE_EQ|INE0LEZ01016",
@@ -1414,7 +1414,7 @@
     "Current Week RSI":75.05,
     "Previous Week RSI":75.09,
     "Weekly RSI Change":-0.04,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":51.6,
     "Previous Hourly RSI":51.83,
     "Hourly RSI Change":-0.23,
@@ -1443,7 +1443,7 @@
     "Reason":"Hourly RSI 51.60; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:03",
+    "Scan Time":"2026-12-28 18:26:00",
     "Symbol":"NSE:UNIONBANK",
     "Tag":"1M-niftymedia-Top-3",
     "Instrument Key":"NSE_EQ|INE692A01016",
@@ -1451,7 +1451,7 @@
     "Current Week RSI":54.76,
     "Previous Week RSI":54.51,
     "Weekly RSI Change":0.25,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":52.74,
     "Previous Hourly RSI":50.92,
     "Hourly RSI Change":1.82,
@@ -1480,7 +1480,7 @@
     "Reason":"Hourly RSI 52.74; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:18",
+    "Scan Time":"2026-12-28 18:26:16",
     "Symbol":"NSE:TIPSMUSIC",
     "Tag":"3M-niftymedia-Top-4",
     "Instrument Key":"NSE_EQ|INE716B01029",
@@ -1488,7 +1488,7 @@
     "Current Week RSI":57.16,
     "Previous Week RSI":58.18,
     "Weekly RSI Change":-1.02,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":54.24,
     "Previous Hourly RSI":56.5,
     "Hourly RSI Change":-2.27,
@@ -1517,7 +1517,7 @@
     "Reason":"Hourly RSI 54.24; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:37",
+    "Scan Time":"2026-12-28 18:26:32",
     "Symbol":"NSE:THELEELA",
     "Tag":"Nifty Smallcap 250-TOP-6",
     "Instrument Key":"NSE_EQ|INE0AQ201015",
@@ -1525,7 +1525,7 @@
     "Current Week RSI":72.12,
     "Previous Week RSI":69.87,
     "Weekly RSI Change":2.25,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":55.09,
     "Previous Hourly RSI":42.69,
     "Hourly RSI Change":12.39,
@@ -1554,7 +1554,7 @@
     "Reason":"Weekly RSI 72.12 > 50; Hourly RSI 55.09; 15m confirmation checked only while monitored"
   },
   {
-    "Scan Time":"2026-12-28 17:55:36",
+    "Scan Time":"2026-12-28 18:26:31",
     "Symbol":"NSE:MEESHO",
     "Tag":"Nifty Smallcap 250-TOP-5",
     "Instrument Key":"NSE_EQ|INE0VDM01015",
@@ -1562,7 +1562,7 @@
     "Current Week RSI":71.44,
     "Previous Week RSI":70.85,
     "Weekly RSI Change":0.59,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":55.45,
     "Previous Hourly RSI":48.62,
     "Hourly RSI Change":6.83,
@@ -1591,7 +1591,7 @@
     "Reason":"Weekly RSI 71.44 > 50; Hourly RSI 55.45; 15m confirmation checked only while monitored"
   },
   {
-    "Scan Time":"2026-12-28 17:56:32",
+    "Scan Time":"2026-12-28 18:27:26",
     "Symbol":"MEESHO",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE0VDM01015",
@@ -1599,7 +1599,7 @@
     "Current Week RSI":71.44,
     "Previous Week RSI":70.85,
     "Weekly RSI Change":0.59,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":55.45,
     "Previous Hourly RSI":48.62,
     "Hourly RSI Change":6.83,
@@ -1628,7 +1628,7 @@
     "Reason":"Hourly RSI 55.45; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:48",
+    "Scan Time":"2026-12-28 18:26:44",
     "Symbol":"JYOTICNC",
     "Tag":"Trend Breakout",
     "Instrument Key":"NSE_EQ|INE980O01024",
@@ -1636,7 +1636,7 @@
     "Current Week RSI":66.98,
     "Previous Week RSI":65.65,
     "Weekly RSI Change":1.33,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":55.6,
     "Previous Hourly RSI":45.0,
     "Hourly RSI Change":10.59,
@@ -1665,7 +1665,7 @@
     "Reason":"Hourly RSI 55.60; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:45",
+    "Scan Time":"2026-12-28 18:26:41",
     "Symbol":"AEGISLOG",
     "Tag":"All Time High",
     "Instrument Key":"NSE_EQ|INE208C01025",
@@ -1673,7 +1673,7 @@
     "Current Week RSI":64.99,
     "Previous Week RSI":67.37,
     "Weekly RSI Change":-2.38,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":57.13,
     "Previous Hourly RSI":70.66,
     "Hourly RSI Change":-13.53,
@@ -1702,7 +1702,7 @@
     "Reason":"Hourly RSI 57.13; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:12",
+    "Scan Time":"2026-12-28 18:26:09",
     "Symbol":"NSE:MANKIND",
     "Tag":"1M-niftypharma-Top-5",
     "Instrument Key":"NSE_EQ|INE634S01028",
@@ -1710,7 +1710,7 @@
     "Current Week RSI":68.01,
     "Previous Week RSI":66.82,
     "Weekly RSI Change":1.18,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":58.71,
     "Previous Hourly RSI":47.76,
     "Hourly RSI Change":10.94,
@@ -1739,7 +1739,7 @@
     "Reason":"Weekly RSI 68.01 > 50; Hourly RSI 58.71; 15m confirmation checked only while monitored"
   },
   {
-    "Scan Time":"2026-12-28 17:55:21",
+    "Scan Time":"2026-12-28 18:26:18",
     "Symbol":"NSE:DRREDDY",
     "Tag":"3M-niftypharma-Top-4",
     "Instrument Key":"NSE_EQ|INE089A01031",
@@ -1747,7 +1747,7 @@
     "Current Week RSI":58.85,
     "Previous Week RSI":55.25,
     "Weekly RSI Change":3.6,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":59.28,
     "Previous Hourly RSI":40.7,
     "Hourly RSI Change":18.59,
@@ -1776,7 +1776,7 @@
     "Reason":"Hourly RSI 59.28; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:33",
+    "Scan Time":"2026-12-28 18:26:29",
     "Symbol":"NSE:SAILIFE",
     "Tag":"Nifty Smallcap 250-TOP-3",
     "Instrument Key":"NSE_EQ|INE570L01029",
@@ -1784,7 +1784,7 @@
     "Current Week RSI":78.32,
     "Previous Week RSI":80.85,
     "Weekly RSI Change":-2.52,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":59.39,
     "Previous Hourly RSI":72.58,
     "Hourly RSI Change":-13.19,
@@ -1813,7 +1813,7 @@
     "Reason":"Hourly RSI 59.39; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:01",
+    "Scan Time":"2026-12-28 18:25:57",
     "Symbol":"NSE:PNB",
     "Tag":"1M-niftymedia-Top-1",
     "Instrument Key":"NSE_EQ|INE160A01022",
@@ -1821,7 +1821,7 @@
     "Current Week RSI":63.63,
     "Previous Week RSI":62.4,
     "Weekly RSI Change":1.23,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":59.57,
     "Previous Hourly RSI":49.59,
     "Hourly RSI Change":9.98,
@@ -1850,7 +1850,7 @@
     "Reason":"Weekly RSI 63.63 > 50; Hourly RSI 59.57; 15m confirmation checked only while monitored"
   },
   {
-    "Scan Time":"2026-12-28 17:55:02",
+    "Scan Time":"2026-12-28 18:25:59",
     "Symbol":"NSE:BANKBARODA",
     "Tag":"1M-niftymedia-Top-2",
     "Instrument Key":"NSE_EQ|INE028A01039",
@@ -1858,7 +1858,7 @@
     "Current Week RSI":64.18,
     "Previous Week RSI":64.01,
     "Weekly RSI Change":0.17,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":59.57,
     "Previous Hourly RSI":58.22,
     "Hourly RSI Change":1.35,
@@ -1887,7 +1887,7 @@
     "Reason":"Weekly RSI 64.18 > 50; Hourly RSI 59.57; 15m confirmation checked only while monitored"
   },
   {
-    "Scan Time":"2026-12-28 17:56:21",
+    "Scan Time":"2026-12-28 18:27:16",
     "Symbol":"WESTLIFE",
     "Tag":"Trend Breakout, Volume Shocker",
     "Instrument Key":"NSE_EQ|INE274F01020",
@@ -1895,7 +1895,7 @@
     "Current Week RSI":50.29,
     "Previous Week RSI":49.12,
     "Weekly RSI Change":1.17,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":61.3,
     "Previous Hourly RSI":55.76,
     "Hourly RSI Change":5.54,
@@ -1924,7 +1924,7 @@
     "Reason":"Hourly RSI 61.30; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:56:12",
+    "Scan Time":"2026-12-28 18:27:07",
     "Symbol":"ALIVUS",
     "Tag":"Trend Breakout, Volume Shocker, All Time High",
     "Instrument Key":"NSE_EQ|INE03Q201024",
@@ -1932,7 +1932,7 @@
     "Current Week RSI":64.3,
     "Previous Week RSI":63.7,
     "Weekly RSI Change":0.61,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":61.54,
     "Previous Hourly RSI":60.33,
     "Hourly RSI Change":1.21,
@@ -1961,7 +1961,7 @@
     "Reason":"Hourly RSI 61.54; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:07",
+    "Scan Time":"2026-12-28 18:26:04",
     "Symbol":"NSE:DIVISLAB",
     "Tag":"1M-niftypharma-Top-1",
     "Instrument Key":"NSE_EQ|INE361B01024",
@@ -1969,7 +1969,7 @@
     "Current Week RSI":82.81,
     "Previous Week RSI":82.72,
     "Weekly RSI Change":0.1,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":62.44,
     "Previous Hourly RSI":60.52,
     "Hourly RSI Change":1.92,
@@ -1998,7 +1998,7 @@
     "Reason":"Hourly RSI 62.44; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:39",
+    "Scan Time":"2026-12-28 18:26:35",
     "Symbol":"NSE:ENGINERSIN",
     "Tag":"Nifty Smallcap 250-TOP-9",
     "Instrument Key":"NSE_EQ|INE510A01028",
@@ -2006,7 +2006,7 @@
     "Current Week RSI":66.71,
     "Previous Week RSI":65.36,
     "Weekly RSI Change":1.36,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":66.42,
     "Previous Hourly RSI":58.96,
     "Hourly RSI Change":7.46,
@@ -2035,7 +2035,7 @@
     "Reason":"Hourly RSI 66.42; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:53",
+    "Scan Time":"2026-12-28 18:26:49",
     "Symbol":"ENGINERSIN",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE510A01028",
@@ -2043,7 +2043,7 @@
     "Current Week RSI":66.71,
     "Previous Week RSI":65.36,
     "Weekly RSI Change":1.36,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":66.42,
     "Previous Hourly RSI":58.96,
     "Hourly RSI Change":7.46,
@@ -2072,7 +2072,7 @@
     "Reason":"Hourly RSI 66.42; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:27",
+    "Scan Time":"2026-12-28 18:26:23",
     "Symbol":"NSE:ASTRAMICRO",
     "Tag":"6M-niftyindiadefence-Top-4",
     "Instrument Key":"NSE_EQ|INE386C01029",
@@ -2080,7 +2080,7 @@
     "Current Week RSI":67.55,
     "Previous Week RSI":67.82,
     "Weekly RSI Change":-0.26,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":70.75,
     "Previous Hourly RSI":73.23,
     "Hourly RSI Change":-2.47,
@@ -2109,7 +2109,7 @@
     "Reason":"Hourly RSI 70.75; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:55:43",
+    "Scan Time":"2026-12-28 18:26:38",
     "Symbol":"SUDEEPPHRM",
     "Tag":"",
     "Instrument Key":"NSE_EQ|INE0QPI01025",
@@ -2117,7 +2117,7 @@
     "Current Week RSI":72.62,
     "Previous Week RSI":69.12,
     "Weekly RSI Change":3.5,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":75.65,
     "Previous Hourly RSI":42.5,
     "Hourly RSI Change":33.15,
@@ -2146,7 +2146,7 @@
     "Reason":"Hourly RSI 75.65; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:56:33",
+    "Scan Time":"2026-12-28 18:27:27",
     "Symbol":"BLUESTONE",
     "Tag":"Volume Shocker, 52 Week High",
     "Instrument Key":"NSE_EQ|INE304W01038",
@@ -2154,7 +2154,7 @@
     "Current Week RSI":59.07,
     "Previous Week RSI":57.64,
     "Weekly RSI Change":1.42,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":79.19,
     "Previous Hourly RSI":72.4,
     "Hourly RSI Change":6.79,
@@ -2183,7 +2183,7 @@
     "Reason":"Hourly RSI 79.19; touch <=30 recorded; waiting for 15m monitoring confirmation"
   },
   {
-    "Scan Time":"2026-12-28 17:57:30",
+    "Scan Time":"2026-12-28 18:28:25",
     "Symbol":"NEWGEN",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE619B01017",
@@ -2191,7 +2191,7 @@
     "Current Week RSI":30.87,
     "Previous Week RSI":31.59,
     "Weekly RSI Change":-0.73,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":18.08,
     "Previous Hourly RSI":26.24,
     "Hourly RSI Change":-8.16,
@@ -2220,7 +2220,7 @@
     "Reason":"Weekly RSI 30.87 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:48",
+    "Scan Time":"2026-12-28 18:28:42",
     "Symbol":"TEGA",
     "Tag":"Trend Breakout, Volume Shocker",
     "Instrument Key":"NSE_EQ|INE011K01018",
@@ -2228,7 +2228,7 @@
     "Current Week RSI":34.4,
     "Previous Week RSI":35.46,
     "Weekly RSI Change":-1.06,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":18.78,
     "Previous Hourly RSI":25.87,
     "Hourly RSI Change":-7.09,
@@ -2257,7 +2257,7 @@
     "Reason":"Weekly RSI 34.40 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:23",
+    "Scan Time":"2026-12-28 18:28:17",
     "Symbol":"CARTRADE",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE290S01011",
@@ -2265,7 +2265,7 @@
     "Current Week RSI":41.36,
     "Previous Week RSI":42.24,
     "Weekly RSI Change":-0.88,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":18.79,
     "Previous Hourly RSI":21.64,
     "Hourly RSI Change":-2.85,
@@ -2294,7 +2294,7 @@
     "Reason":"Weekly RSI 41.36 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:02",
+    "Scan Time":"2026-12-28 18:27:57",
     "Symbol":"NSE:CYIENTDLM",
     "Tag":"6M-niftyindiadefence-Top-2",
     "Instrument Key":"NSE_EQ|INE055S01018",
@@ -2302,7 +2302,7 @@
     "Current Week RSI":48.7,
     "Previous Week RSI":65.12,
     "Weekly RSI Change":-16.42,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":19.94,
     "Previous Hourly RSI":56.08,
     "Hourly RSI Change":-36.14,
@@ -2331,7 +2331,7 @@
     "Reason":"Weekly RSI 48.70 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:33",
+    "Scan Time":"2026-12-28 18:28:27",
     "Symbol":"BALKRISIND",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE787D01026",
@@ -2339,7 +2339,7 @@
     "Current Week RSI":49.49,
     "Previous Week RSI":49.96,
     "Weekly RSI Change":-0.47,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":25.52,
     "Previous Hourly RSI":28.79,
     "Hourly RSI Change":-3.27,
@@ -2368,7 +2368,7 @@
     "Reason":"Weekly RSI 49.49 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:18",
+    "Scan Time":"2026-12-28 18:28:12",
     "Symbol":"FACT",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE188A01015",
@@ -2376,7 +2376,7 @@
     "Current Week RSI":49.55,
     "Previous Week RSI":52.04,
     "Weekly RSI Change":-2.49,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":26.61,
     "Previous Hourly RSI":35.62,
     "Hourly RSI Change":-9.02,
@@ -2405,7 +2405,7 @@
     "Reason":"Weekly RSI 49.55 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:58:05",
+    "Scan Time":"2026-12-28 18:28:58",
     "Symbol":"HEXT",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE093A01041",
@@ -2413,7 +2413,7 @@
     "Current Week RSI":40.09,
     "Previous Week RSI":42.14,
     "Weekly RSI Change":-2.05,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":26.86,
     "Previous Hourly RSI":36.91,
     "Hourly RSI Change":-10.05,
@@ -2442,7 +2442,7 @@
     "Reason":"Weekly RSI 40.09 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:58:03",
+    "Scan Time":"2026-12-28 18:28:57",
     "Symbol":"AXISCADES",
     "Tag":"Volume Shocker, All Time High",
     "Instrument Key":"NSE_EQ|INE555B01013",
@@ -2450,7 +2450,7 @@
     "Current Week RSI":45.05,
     "Previous Week RSI":46.27,
     "Weekly RSI Change":-1.22,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":27.37,
     "Previous Hourly RSI":34.19,
     "Hourly RSI Change":-6.82,
@@ -2479,7 +2479,7 @@
     "Reason":"Weekly RSI 45.05 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:29",
+    "Scan Time":"2026-12-28 18:28:23",
     "Symbol":"MASTEK",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE759A01021",
@@ -2487,7 +2487,7 @@
     "Current Week RSI":44.38,
     "Previous Week RSI":45.11,
     "Weekly RSI Change":-0.72,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":27.41,
     "Previous Hourly RSI":36.75,
     "Hourly RSI Change":-9.35,
@@ -2516,7 +2516,7 @@
     "Reason":"Weekly RSI 44.38 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:25",
+    "Scan Time":"2026-12-28 18:28:20",
     "Symbol":"WHIRLPOOL",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE716A01013",
@@ -2524,7 +2524,7 @@
     "Current Week RSI":41.69,
     "Previous Week RSI":41.86,
     "Weekly RSI Change":-0.18,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":28.27,
     "Previous Hourly RSI":34.95,
     "Hourly RSI Change":-6.68,
@@ -2553,7 +2553,7 @@
     "Reason":"Weekly RSI 41.69 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:58",
+    "Scan Time":"2026-12-28 18:28:52",
     "Symbol":"LLOYDSENGG",
     "Tag":"Volume Shocker, All Time High",
     "Instrument Key":"NSE_EQ|INE093R01011",
@@ -2561,7 +2561,7 @@
     "Current Week RSI":40.29,
     "Previous Week RSI":42.14,
     "Weekly RSI Change":-1.85,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":28.4,
     "Previous Hourly RSI":39.99,
     "Hourly RSI Change":-11.58,
@@ -2590,7 +2590,7 @@
     "Reason":"Weekly RSI 40.29 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:45",
+    "Scan Time":"2026-12-28 18:28:39",
     "Symbol":"PINELABS",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE15B701018",
@@ -2598,7 +2598,7 @@
     "Current Week RSI":44.33,
     "Previous Week RSI":45.62,
     "Weekly RSI Change":-1.3,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":29.16,
     "Previous Hourly RSI":39.85,
     "Hourly RSI Change":-10.7,
@@ -2627,7 +2627,7 @@
     "Reason":"Weekly RSI 44.33 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:34",
+    "Scan Time":"2026-12-28 18:28:29",
     "Symbol":"ASTRAL",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE006I01046",
@@ -2635,7 +2635,7 @@
     "Current Week RSI":27.32,
     "Previous Week RSI":27.37,
     "Weekly RSI Change":-0.06,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":29.29,
     "Previous Hourly RSI":29.67,
     "Hourly RSI Change":-0.38,
@@ -2664,7 +2664,7 @@
     "Reason":"Weekly RSI 27.32 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:56:48",
+    "Scan Time":"2026-12-28 18:27:42",
     "Symbol":"NSE:LGEINDIA",
     "Tag":"IPO",
     "Instrument Key":"NSE_EQ|INE324D01010",
@@ -2672,7 +2672,7 @@
     "Current Week RSI":45.91,
     "Previous Week RSI":48.12,
     "Weekly RSI Change":-2.21,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":31.75,
     "Previous Hourly RSI":42.41,
     "Hourly RSI Change":-10.66,
@@ -2701,7 +2701,7 @@
     "Reason":"Weekly RSI 45.91 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:52",
+    "Scan Time":"2026-12-28 18:28:45",
     "Symbol":"ATGL",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE399L01023",
@@ -2709,7 +2709,7 @@
     "Current Week RSI":32.57,
     "Previous Week RSI":32.86,
     "Weekly RSI Change":-0.29,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":32.92,
     "Previous Hourly RSI":34.98,
     "Hourly RSI Change":-2.06,
@@ -2738,7 +2738,7 @@
     "Reason":"Weekly RSI 32.57 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:28",
+    "Scan Time":"2026-12-28 18:28:22",
     "Symbol":"BBTC",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE050A01025",
@@ -2746,7 +2746,7 @@
     "Current Week RSI":35.84,
     "Previous Week RSI":37.04,
     "Weekly RSI Change":-1.19,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":34.08,
     "Previous Hourly RSI":47.77,
     "Hourly RSI Change":-13.69,
@@ -2775,7 +2775,7 @@
     "Reason":"Weekly RSI 35.84 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:56:57",
+    "Scan Time":"2026-12-28 18:27:51",
     "Symbol":"NSE:SUNTV",
     "Tag":"3M-niftymedia-Top-2",
     "Instrument Key":"NSE_EQ|INE424H01027",
@@ -2783,7 +2783,7 @@
     "Current Week RSI":46.84,
     "Previous Week RSI":46.89,
     "Weekly RSI Change":-0.05,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":34.44,
     "Previous Hourly RSI":36.76,
     "Hourly RSI Change":-2.33,
@@ -2812,7 +2812,7 @@
     "Reason":"Weekly RSI 46.84 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:37",
+    "Scan Time":"2026-12-28 18:28:31",
     "Symbol":"CAPLIPOINT",
     "Tag":"Volume Shocker, All Time High",
     "Instrument Key":"NSE_EQ|INE475E01026",
@@ -2820,7 +2820,7 @@
     "Current Week RSI":37.6,
     "Previous Week RSI":37.61,
     "Weekly RSI Change":-0.02,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":34.75,
     "Previous Hourly RSI":37.64,
     "Hourly RSI Change":-2.89,
@@ -2849,7 +2849,7 @@
     "Reason":"Weekly RSI 37.60 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:39",
+    "Scan Time":"2026-12-28 18:28:33",
     "Symbol":"PCJEWELLER",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE785M01021",
@@ -2857,7 +2857,7 @@
     "Current Week RSI":49.22,
     "Previous Week RSI":49.34,
     "Weekly RSI Change":-0.13,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":36.33,
     "Previous Hourly RSI":40.42,
     "Hourly RSI Change":-4.09,
@@ -2886,7 +2886,7 @@
     "Reason":"Weekly RSI 49.22 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:49",
+    "Scan Time":"2026-12-28 18:28:43",
     "Symbol":"TATACHEM",
     "Tag":"Trend Breakout, Volume Shocker",
     "Instrument Key":"NSE_EQ|INE092A01019",
@@ -2894,7 +2894,7 @@
     "Current Week RSI":46.9,
     "Previous Week RSI":46.75,
     "Weekly RSI Change":0.15,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":36.33,
     "Previous Hourly RSI":31.44,
     "Hourly RSI Change":4.89,
@@ -2923,7 +2923,7 @@
     "Reason":"Weekly RSI 46.90 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:43",
+    "Scan Time":"2026-12-28 18:28:38",
     "Symbol":"AWFIS",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE108V01019",
@@ -2931,7 +2931,7 @@
     "Current Week RSI":40.35,
     "Previous Week RSI":40.23,
     "Weekly RSI Change":0.13,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":38.89,
     "Previous Hourly RSI":36.92,
     "Hourly RSI Change":1.96,
@@ -2960,7 +2960,7 @@
     "Reason":"Weekly RSI 40.35 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:40",
+    "Scan Time":"2026-12-28 18:28:35",
     "Symbol":"SHAREINDIA",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE932X01026",
@@ -2968,7 +2968,7 @@
     "Current Week RSI":47.34,
     "Previous Week RSI":48.19,
     "Weekly RSI Change":-0.85,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":40.67,
     "Previous Hourly RSI":47.92,
     "Hourly RSI Change":-7.24,
@@ -2997,7 +2997,7 @@
     "Reason":"Weekly RSI 47.34 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:32",
+    "Scan Time":"2026-12-28 18:28:26",
     "Symbol":"ASHOKA",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE442H01029",
@@ -3005,7 +3005,7 @@
     "Current Week RSI":37.98,
     "Previous Week RSI":38.78,
     "Weekly RSI Change":-0.81,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":40.97,
     "Previous Hourly RSI":50.6,
     "Hourly RSI Change":-9.63,
@@ -3034,7 +3034,7 @@
     "Reason":"Weekly RSI 37.98 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:57",
+    "Scan Time":"2026-12-28 18:28:50",
     "Symbol":"ELECON",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE205B01031",
@@ -3042,7 +3042,7 @@
     "Current Week RSI":43.34,
     "Previous Week RSI":42.72,
     "Weekly RSI Change":0.62,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":42.21,
     "Previous Hourly RSI":34.29,
     "Hourly RSI Change":7.92,
@@ -3071,7 +3071,7 @@
     "Reason":"Weekly RSI 43.34 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:42",
+    "Scan Time":"2026-12-28 18:28:37",
     "Symbol":"SWANCORP",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE665A01038",
@@ -3079,7 +3079,7 @@
     "Current Week RSI":43.59,
     "Previous Week RSI":45.83,
     "Weekly RSI Change":-2.24,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":43.91,
     "Previous Hourly RSI":49.94,
     "Hourly RSI Change":-6.03,
@@ -3108,7 +3108,7 @@
     "Reason":"Weekly RSI 43.59 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:58:10",
+    "Scan Time":"2026-12-28 18:29:04",
     "Symbol":"HBLENGINE",
     "Tag":"",
     "Instrument Key":"NSE_EQ|INE292B01021",
@@ -3116,7 +3116,7 @@
     "Current Week RSI":44.69,
     "Previous Week RSI":45.96,
     "Weekly RSI Change":-1.27,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":44.17,
     "Previous Hourly RSI":55.48,
     "Hourly RSI Change":-11.31,
@@ -3145,7 +3145,7 @@
     "Reason":"Weekly RSI 44.69 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:59",
+    "Scan Time":"2026-12-28 18:28:53",
     "Symbol":"SCHNEIDER",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE839M01018",
@@ -3153,7 +3153,7 @@
     "Current Week RSI":41.63,
     "Previous Week RSI":42.3,
     "Weekly RSI Change":-0.67,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":45.81,
     "Previous Hourly RSI":51.79,
     "Hourly RSI Change":-5.98,
@@ -3182,7 +3182,7 @@
     "Reason":"Weekly RSI 41.63 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:13",
+    "Scan Time":"2026-12-28 18:28:07",
     "Symbol":"E2E",
     "Tag":"",
     "Instrument Key":"NSE_EQ|INE255Z01027",
@@ -3190,7 +3190,7 @@
     "Current Week RSI":42.52,
     "Previous Week RSI":42.52,
     "Weekly RSI Change":0.0,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":46.46,
     "Previous Hourly RSI":48.89,
     "Hourly RSI Change":-2.43,
@@ -3219,7 +3219,7 @@
     "Reason":"Weekly RSI 42.52 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:53",
+    "Scan Time":"2026-12-28 18:28:47",
     "Symbol":"JSWINFRA",
     "Tag":"Volume Shocker, 52 Week High",
     "Instrument Key":"NSE_EQ|INE880J01026",
@@ -3227,7 +3227,7 @@
     "Current Week RSI":48.21,
     "Previous Week RSI":47.5,
     "Weekly RSI Change":0.71,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":48.64,
     "Previous Hourly RSI":42.94,
     "Hourly RSI Change":5.7,
@@ -3256,7 +3256,7 @@
     "Reason":"Weekly RSI 48.21 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:57:17",
+    "Scan Time":"2026-12-28 18:28:11",
     "Symbol":"GODREJAGRO",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE850D01014",
@@ -3264,7 +3264,7 @@
     "Current Week RSI":46.62,
     "Previous Week RSI":45.82,
     "Weekly RSI Change":0.8,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":49.13,
     "Previous Hourly RSI":43.04,
     "Hourly RSI Change":6.09,
@@ -3293,7 +3293,7 @@
     "Reason":"Weekly RSI 46.62 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:58:01",
+    "Scan Time":"2026-12-28 18:28:54",
     "Symbol":"HFCL",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE548A01028",
@@ -3301,7 +3301,7 @@
     "Current Week RSI":42.95,
     "Previous Week RSI":42.46,
     "Weekly RSI Change":0.48,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":49.6,
     "Previous Hourly RSI":45.91,
     "Hourly RSI Change":3.69,
@@ -3330,7 +3330,7 @@
     "Reason":"Weekly RSI 42.95 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:55:59",
+    "Scan Time":"2026-12-28 18:26:54",
     "Symbol":"JINDALSAW",
     "Tag":"Volume Shocker, Watch for Entry",
     "Instrument Key":"NSE_EQ|INE324A01032",
@@ -3338,7 +3338,7 @@
     "Current Week RSI":43.22,
     "Previous Week RSI":43.03,
     "Weekly RSI Change":0.19,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":50.27,
     "Previous Hourly RSI":44.08,
     "Hourly RSI Change":6.19,
@@ -3367,7 +3367,7 @@
     "Reason":"Weekly RSI 43.22 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:56:17",
+    "Scan Time":"2026-12-28 18:27:11",
     "Symbol":"MIDHANI",
     "Tag":"Volume Shocker, All Time High",
     "Instrument Key":"NSE_EQ|INE099Z01011",
@@ -3375,7 +3375,7 @@
     "Current Week RSI":49.23,
     "Previous Week RSI":49.35,
     "Weekly RSI Change":-0.11,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":51.0,
     "Previous Hourly RSI":53.6,
     "Hourly RSI Change":-2.6,
@@ -3404,7 +3404,7 @@
     "Reason":"Weekly RSI 49.23 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:56:01",
+    "Scan Time":"2026-12-28 18:26:56",
     "Symbol":"MANYAVAR",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE825V01034",
@@ -3412,7 +3412,7 @@
     "Current Week RSI":49.69,
     "Previous Week RSI":47.71,
     "Weekly RSI Change":1.97,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":62.55,
     "Previous Hourly RSI":46.45,
     "Hourly RSI Change":16.1,
@@ -3441,7 +3441,7 @@
     "Reason":"Weekly RSI 49.69 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:56:14",
+    "Scan Time":"2026-12-28 18:27:09",
     "Symbol":"STAR",
     "Tag":"Volume Shocker, All Time High",
     "Instrument Key":"NSE_EQ|INE939A01011",
@@ -3449,7 +3449,7 @@
     "Current Week RSI":46.21,
     "Previous Week RSI":42.78,
     "Weekly RSI Change":3.44,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":67.43,
     "Previous Hourly RSI":48.99,
     "Hourly RSI Change":18.45,
@@ -3478,7 +3478,7 @@
     "Reason":"Weekly RSI 46.21 <= 50"
   },
   {
-    "Scan Time":"2026-12-28 17:56:39",
+    "Scan Time":"2026-12-28 18:27:33",
     "Symbol":"STLTECH",
     "Tag":"Volume Shocker",
     "Instrument Key":"NSE_EQ|INE089C01029",
@@ -3486,7 +3486,7 @@
     "Current Week RSI":46.06,
     "Previous Week RSI":44.99,
     "Weekly RSI Change":1.07,
-    "Current Hour":"2026-12-28 17:00",
+    "Current Hour":"2026-12-28 18:00",
     "Current Hourly RSI":70.37,
     "Previous Hourly RSI":64.21,
     "Hourly RSI Change":6.16,
